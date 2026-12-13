@@ -95,7 +95,8 @@ Encabezados del servidor:
 
 Ejemplo real del crawler en funcionamiento en Windows (`cmd.exe`), descargando los recursos (CSS, JS, imágenes y PDF) de un sitio y mostrando cada archivo con el prefijo `[+] Guardado:`:
 
-![Ejecución del crawler en la terminal](images/captura.png)
+![Ejecución del crawler en la terminal](<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cad4c2b3-b521-462f-bf4c-06bb035a2307" />
+)
 
 ## 🔍 Cómo funciona
 
