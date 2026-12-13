@@ -14,6 +14,7 @@ Herramienta en **Python** para rastrear un sitio web y descargar sus recursos p�
 - [Instalación](#-instalación)
 - [Uso](#-uso)
 - [Ejemplo de salida](#-ejemplo-de-salida)
+  - [Captura de ejecución](#-captura-de-ejecución)
 - [Cómo funciona](#-cómo-funciona)
 - [Configuración](#-configuración)
 - [Estructura del proyecto](#-estructura-del-proyecto)
@@ -90,6 +91,12 @@ Encabezados del servidor:
 [✓] Extracción finalizada.
 ```
 
+### 📸 Captura de ejecución
+
+Ejemplo real del crawler en funcionamiento en Windows (`cmd.exe`), descargando los recursos (CSS, JS, imágenes y PDF) de un sitio y mostrando cada archivo con el prefijo `[+] Guardado:`:
+
+![Ejecución del crawler en la terminal](images/captura.png)
+
 ## 🔍 Cómo funciona
 
 | Función | Descripción |
@@ -122,6 +129,8 @@ Puedes ajustar el comportamiento editando estas variables en `crawler.py`:
 ```text
 Haking--WEB/
 ├── crawler.py    # Script principal
+├── images/
+│   └── captura.png   # Captura de ejecución usada en el README
 └── README.md     # Documentación
 ```
 
